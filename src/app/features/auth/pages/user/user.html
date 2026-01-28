@@ -1,0 +1,172 @@
+<section class="py-12 bg-white dark:bg-slate-900" dir="rtl">
+    <div class="container mx-auto px-4">
+        <div class="grid lg:grid-cols-4 gap-8">
+            <!-- Sidebar -->
+            <aside class="lg:col-span-1">
+                <div class="bg-gray-50 dark:bg-slate-800 rounded-2xl p-6">
+                    <div class="text-center mb-6 pb-6 border-b border-gray-200 dark:border-slate-700">
+                        <div
+                            class="w-20 h-20 bg-green-100 dark:bg-green-900 rounded-full flex items-center justify-center text-green-600 dark:text-green-400 text-3xl mx-auto mb-3">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-gray-900 dark:text-white">أحمد محمد</h3>
+                        <p class="text-sm text-gray-500 dark:text-gray-400">ahmed@example.com</p>
+                    </div>
+
+                    <nav class="space-y-2">
+                        <a href="#"
+                            class="flex items-center gap-3 px-4 py-3 rounded-lg bg-green-50 dark:bg-green-900/30 text-green-600 dark:text-green-400 font-bold">
+                            <i class="fas fa-shopping-bag"></i> طلباتي
+                        </a>
+                        <a href="#"
+                            class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-700 transition-colors">
+                            <i class="fas fa-map-marker-alt"></i> العناوين
+                        </a>
+                        <a href="#"
+                            class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-700 transition-colors">
+                            <i class="fas fa-heart"></i> المفضلة
+                        </a>
+                        <a href="#"
+                            class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-700 transition-colors">
+                            <i class="fas fa-user-cog"></i> الإعدادات
+                        </a>
+                        <a href="#"
+                            class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-red-50 dark:hover:bg-red-900/20 text-red-600 transition-colors">
+                            <i class="fas fa-sign-out-alt"></i> تسجيل الخروج
+                        </a>
+                    </nav>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <div class="lg:col-span-3">
+                <div class="bg-gray-50 dark:bg-slate-800 rounded-2xl p-6 md:p-8">
+                    <h2 class="text-2xl font-bold mb-6 text-gray-900 dark:text-white">طلباتي</h2>
+
+                    <!-- Order 1 -->
+                    <div
+                        class="bg-white dark:bg-slate-700 rounded-xl p-6 mb-4 border border-gray-200 dark:border-slate-600">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 dark:text-white">طلب #12345</h3>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">تاريخ الطلب: 15 يناير 2024</p>
+                            </div>
+                            <span
+                                class="px-4 py-2 bg-green-100 dark:bg-green-900 text-green-700 dark:text-green-300 rounded-full text-sm font-bold">تم
+                                التوصيل</span>
+                        </div>
+
+                        <div class="space-y-3 mb-4">
+                            <div class="flex gap-3">
+                                <img src="https://images.unsplash.com/photo-1597362925123-77861d3fbac7?auto=format&amp;fit=crop&amp;q=80&amp;w=60"
+                                    alt="طماطم" class="w-16 h-16 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-sm">طماطم بلدي</h4>
+                                    <p class="text-xs text-gray-500 dark:text-gray-400">الكمية: 2 × 10 ج.م</p>
+                                </div>
+                                <span class="font-bold text-green-600">20 ج.م</span>
+                            </div>
+                            <div class="flex gap-3">
+                                <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&amp;fit=crop&amp;q=80&amp;w=60"
+                                    alt="برتقال" class="w-16 h-16 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-sm">برتقال عصير</h4>
+                                    <p class="text-xs text-gray-500 dark:text-gray-400">الكمية: 1 × 15 ج.م</p>
+                                </div>
+                                <span class="font-bold text-green-600">15 ج.م</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex justify-between items-center pt-4 border-t border-gray-200 dark:border-slate-600">
+                            <span class="font-bold text-lg">الإجمالي: 35 ج.م</span>
+                            <div class="flex gap-2">
+                                <button
+                                    class="px-4 py-2 border border-gray-200 dark:border-slate-600 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-600 transition-colors text-sm font-medium">
+                                    تفاصيل الطلب
+                                </button>
+                                <button
+                                    class="px-4 py-2 bg-green-600 hover:bg-green-700 text-white rounded-lg transition-colors text-sm font-medium">
+                                    إعادة الطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Order 2 -->
+                    <div
+                        class="bg-white dark:bg-slate-700 rounded-xl p-6 mb-4 border border-gray-200 dark:border-slate-600">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 dark:text-white">طلب #12344</h3>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">تاريخ الطلب: 12 يناير 2024</p>
+                            </div>
+                            <span
+                                class="px-4 py-2 bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-300 rounded-full text-sm font-bold">جاري
+                                التوصيل</span>
+                        </div>
+
+                        <div class="space-y-3 mb-4">
+                            <div class="flex gap-3">
+                                <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&amp;fit=crop&amp;q=80&amp;w=60"
+                                    alt="باقة" class="w-16 h-16 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-sm">باقة البيت الأسبوعية</h4>
+                                    <p class="text-xs text-gray-500 dark:text-gray-400">الكمية: 1</p>
+                                </div>
+                                <span class="font-bold text-green-600">450 ج.م</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex justify-between items-center pt-4 border-t border-gray-200 dark:border-slate-600">
+                            <span class="font-bold text-lg">الإجمالي: 450 ج.م</span>
+                            <div class="flex gap-2">
+                                <button
+                                    class="px-4 py-2 border border-gray-200 dark:border-slate-600 rounded-lg hover:bg-gray-100 dark:hover:bg-slate-600 transition-colors text-sm font-medium">
+                                    تتبع الطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Order 3 -->
+                    <div class="bg-white dark:bg-slate-700 rounded-xl p-6 border border-gray-200 dark:border-slate-600">
+                        <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-4">
+                            <div>
+                                <h3 class="font-bold text-lg text-gray-900 dark:text-white">طلب #12343</h3>
+                                <p class="text-sm text-gray-500 dark:text-gray-400">تاريخ الطلب: 8 يناير 2024</p>
+                            </div>
+                            <span
+                                class="px-4 py-2 bg-yellow-100 dark:bg-yellow-900 text-yellow-700 dark:text-yellow-300 rounded-full text-sm font-bold">قيد
+                                التجهيز</span>
+                        </div>
+
+                        <div class="space-y-3 mb-4">
+                            <div class="flex gap-3">
+                                <img src="https://images.unsplash.com/photo-1596097635121-14b63b7a0c19?auto=format&amp;fit=crop&amp;q=80&amp;w=60"
+                                    alt="خيار" class="w-16 h-16 object-cover rounded-lg">
+                                <div class="flex-1">
+                                    <h4 class="font-bold text-sm">خيار صوب</h4>
+                                    <p class="text-xs text-gray-500 dark:text-gray-400">الكمية: 3 × 12 ج.م</p>
+                                </div>
+                                <span class="font-bold text-green-600">36 ج.م</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex justify-between items-center pt-4 border-t border-gray-200 dark:border-slate-600">
+                            <span class="font-bold text-lg">الإجمالي: 36 ج.م</span>
+                            <div class="flex gap-2">
+                                <button
+                                    class="px-4 py-2 border border-red-200 dark:border-red-800 text-red-600 rounded-lg hover:bg-red-50 dark:hover:bg-red-900/20 transition-colors text-sm font-medium">
+                                    إلغاء الطلب
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

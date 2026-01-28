@@ -1,0 +1,45 @@
+<section class="py-16 min-h-screen flex items-center justify-center bg-gray-50 dark:bg-dark-bg">
+            <div class="container mx-auto px-4">
+                <div class="max-w-md mx-auto">
+                    <div class="bg-white dark:bg-dark-card rounded-2xl shadow-xl p-8 border border-gray-100 dark:border-gray-700">
+                        <div class="text-center mb-8">
+                            <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6 text-green-600">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="smartphone" class="lucide lucide-smartphone w-10 h-10"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+                            </div>
+                            <h2 class="text-3xl font-bold mb-2">تأكيد رقم الهاتف</h2>
+                            <p class="text-gray-500 dark:text-gray-400 mb-4">أدخل رمز التحقق المرسل إلى</p>
+                            <p class="text-lg font-bold text-green-600">+20 *** *** 321</p>
+                        </div>
+
+                        <form class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-bold mb-4 text-center">رمز التحقق</label>
+                                <div class="flex gap-2 justify-center" dir="ltr">
+                                    <input type="text" maxlength="1" class="otp-input bg-gray-50 dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all" oninput="moveToNext(this, 'otp2')">
+                                    <input type="text" maxlength="1" id="otp2" class="otp-input bg-gray-50 dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all" oninput="moveToNext(this, 'otp3')">
+                                    <input type="text" maxlength="1" id="otp3" class="otp-input bg-gray-50 dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all" oninput="moveToNext(this, 'otp4')">
+                                    <input type="text" maxlength="1" id="otp4" class="otp-input bg-gray-50 dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all" oninput="moveToNext(this, 'otp5')">
+                                    <input type="text" maxlength="1" id="otp5" class="otp-input bg-gray-50 dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all" oninput="moveToNext(this, 'otp6')">
+                                    <input type="text" maxlength="1" id="otp6" class="otp-input bg-gray-50 dark:bg-gray-800 border-2 border-gray-200 dark:border-gray-700 rounded-xl focus:ring-2 focus:ring-green-500 focus:border-green-500 transition-all">
+                                </div>
+                            </div>
+
+                            <div class="text-center">
+                                <p class="text-sm text-gray-500 dark:text-gray-400 mb-2">لم يصلك الرمز؟</p>
+                                <button type="button" id="resend-btn" class="text-green-600 hover:text-green-700 font-bold text-sm">إعادة إرسال الرمز</button>
+                            </div>
+
+                            <button type="button" onclick="showPage('login')" class="w-full bg-green-600 hover:bg-green-700 text-white py-3.5 rounded-xl font-bold text-lg transition-all transform hover:scale-[1.02] shadow-lg shadow-green-600/30 flex items-center justify-center gap-2">
+                                تأكيد الرقم <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check" class="lucide lucide-check w-5 h-5"><path d="M20 6 9 17l-5-5"></path></svg>
+                            </button>
+                        </form>
+
+                        <div class="mt-6 text-center">
+                            <button onclick="showPage('register')" class="text-gray-500 dark:text-gray-400 hover:text-green-600 text-sm">
+                                تغيير رقم الهاتف
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>

@@ -1,0 +1,58 @@
+<section class="py-16 min-h-screen flex items-center justify-center bg-gray-50 dark:bg-dark-bg">
+    <div class="container mx-auto px-4">
+        <div class="max-w-md mx-auto">
+            <div
+                class="bg-white dark:bg-dark-card rounded-2xl shadow-xl p-8 border border-gray-100 dark:border-gray-700 text-center">
+                <div
+                    class="bg-blue-100 dark:bg-blue-900/30 w-24 h-24 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        data-lucide="mail" class="lucide lucide-mail w-12 h-12 text-blue-600 dark:text-blue-400">
+                        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    </svg>
+                </div>
+
+                <h2 class="text-3xl font-bold mb-4">فعّل بريدك الإلكتروني</h2>
+                <p class="text-gray-600 dark:text-gray-300 mb-2">لقد أرسلنا رابط تفعيل إلى:</p>
+                <p class="text-lg font-bold text-primary-600 mb-6">example@email.com</p>
+
+                <div
+                    class="bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 rounded-xl p-4 mb-8 text-right">
+                    <p class="text-sm text-blue-800 dark:text-blue-300 leading-relaxed">
+                        يرجى فتح بريدك الإلكتروني والضغط على رابط التفعيل لإكمال التسجيل. إذا لم تجد الرسالة، تحقق من
+                        مجلد الرسائل غير المرغوب فيها (Spam).
+                    </p>
+                </div>
+
+                <div class="space-y-3">
+                    <button type="button"
+                        class="w-full bg-primary-600 hover:bg-primary-700 text-white py-3 rounded-xl font-bold transition-all flex items-center justify-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            data-lucide="refresh-cw" class="lucide lucide-refresh-cw w-5 h-5">
+                            <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+                            <path d="M21 3v5h-5"></path>
+                            <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+                            <path d="M8 16H3v5"></path>
+                        </svg>
+                        إعادة إرسال رسالة التفعيل
+                    </button>
+
+                    <button type="button" onclick="showPage('phone-verification')"
+                        class="w-full bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 py-3 rounded-xl font-bold transition-all">
+                        تخطي وتفعيل رقم الهاتف
+                    </button>
+                </div>
+
+                <div class="mt-8 pt-6 border-t border-gray-100 dark:border-gray-700">
+                    <p class="text-sm text-gray-500 dark:text-gray-400 mb-3">هل تريد تغيير البريد الإلكتروني؟</p>
+                    <button onclick="showPage('register')"
+                        class="text-primary-600 hover:text-primary-700 font-medium text-sm">
+                        تغيير البريد الإلكتروني
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

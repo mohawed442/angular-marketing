@@ -1,0 +1,1104 @@
+<section>
+  <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 px-6 md:px-20 py-16 text-end gap-5 gap-y-10  ">
+
+    <div
+      class="col-span-1 bg-gray-50 h-fit self-start lg:sticky top-24   text-end p-10 rounded-lg lg:order-last [&_label]:cursor-pointer  [&_input]:cursor-pointer">
+      <h3 class=" text-lg font-bold mb-6 text-gray-900 dark:text-white  gap-2 ">
+        الفلاتر
+        <i class="fa-solid fa-filter text-green-600"></i>
+      </h3>
+      <div class="text-sm  border-b border-b-gray-200 py-5">
+        <h4 class="pb-5 text-base font-bold ">القسم</h4>
+        <form action="">
+          <span class="block py-2">
+            <label class="pe-2" for="خضروات">خضروات</label>
+            <input type="checkbox" name="" id="خضروات">
+          </span>
+
+          <span class="block py-2">
+            <label class="pe-2" for="فواكه">فواكه</label>
+            <input type="checkbox" name="" id="فواكه">
+          </span>
+
+          <span class="block py-2">
+            <label class="pe-2" for="بقالة">بقالة</label>
+            <input type="checkbox" name="" id="بقالة">
+          </span>
+
+          <span class="block py-2">
+            <label class="pe-2" for="مجمدات">مجمدات</label>
+            <input type="checkbox" name="" id="مجمدات">
+          </span>
+
+        </form>
+      </div>
+      <div class="text-sm border-b border-b-gray-200 py-5">
+        <h4 class="pb-5 text-base font-bold ">السعر</h4>
+        <form action="">
+          <span class="block py-2">
+            <label class="pe-2" for="one">أقل من 20 ج.م</label>
+            <input type="radio" name="a" id="one">
+          </span>
+
+          <span class="block py-2">
+            <label class="pe-2" for="tow">20 - 50 ج.م</label>
+            <input type="radio" name="a" id="tow">
+          </span>
+
+          <span class="block py-2">
+            <label class="pe-2" for="three">أكثر من 50 ج.م</label>
+            <input type="radio" name="a" id="three">
+          </span>
+
+
+        </form>
+      </div>
+      <div class="text-sm  py-5">
+        <h4 class="pb-5 text-base font-bold ">الحالة</h4>
+        <form action="">
+          <span class="block py-2">
+            <label class="pe-2" for="طازج">طازج</label>
+            <input type="checkbox" name="" id="طازج">
+          </span>
+
+          <span class="block py-2">
+            <label class="pe-2" for="مجمد">مجمد</label>
+            <input type="checkbox" name="" id="مجمد">
+          </span>
+
+          <span class="block py-2">
+            <label class="pe-2" for="عروض">عروض</label>
+            <input type="checkbox" name="" id="عروض">
+          </span>
+
+        </form>
+      </div>
+
+      <button
+        class="cursor-pointer w-full mt-6 px-4 py-2 bg-green-600 hover:bg-green-700 text-white rounded-lg font-bold transition-colors">
+        تطبيق الفلاتر
+      </button>
+
+    </div>
+
+    <div class="pruduct col-span-3  ">
+      <div class=" pb-10">
+        <h2 class="text-2xl font-bold text-gray-900">جميع المنتجات</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10  ">
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class=" grid-cols-1 relative  group bg-white rounded-2xl overflow-hidden
+              shadow-md hover:shadow-2xl transition-all duration-300
+              hover:-translate-y-1">
+
+          <div class="overflow-hidden">
+            <img class=" h-55 w-full object-cover group-hover:scale-105 group-hover:opacity-85 transition duration-500 "
+              src="/img/grocery.png" alt="">
+          </div>
+          <div class="flex gap-x-4 absolute top-20 left-20 w-2xl b">
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-red-500 hover:text-white "><i
+                class="text-2xl fa-regular fa-heart hover:translate-0.5"></i></span>
+            <span
+              class="opacity-0 p-4 bg-gray-200/70 rounded-full cursor-pointer group-hover:opacity-100 hover:bg-green-500 hover:text-white ">
+              <a href="#"><i class="text-2xl fa-regular fa-eye hover:translate-0.5"></i></a>
+            </span>
+          </div>
+
+          <div class="p-4">
+
+            <div class="flex justify-between items-center mb-2">
+              <div class="flex text-xs gap-1">
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-yellow-400 fa-solid fa-star"></i>
+                <i class="text-gray-300 fa-solid fa-star"></i>
+              </div>
+
+              <span class="text-xs text-gray-500 bg-gray-100 px-2 py-1 rounded-full">
+                خضروات
+              </span>
+            </div>
+
+            <h3 class="font-bold text-lg text-gray-800 mb-1 
+                 group-hover:text-green-600 transition-colors">
+              طماطم بلدي
+            </h3>
+
+            <!-- الوزن -->
+            <span class="text-sm text-gray-500 block mb-4">1 كجم</span>
+
+            <div class="flex justify-between items-center">
+              <button class="bg-gradient-to-r from-green-500 to-green-700
+                       text-white px-5 py-2 rounded-xl font-semibold
+                       hover:scale-105 transition duration-300
+                       shadow-md hover:shadow-xl">
+                أضف الآن
+              </button>
+
+              <span class="text-lg font-bold text-green-600">
+                ج م 10
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </div>
+</section>

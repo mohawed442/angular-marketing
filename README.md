@@ -1,59 +1,183 @@
-# FreshMarket
+text
+fresh_market/
+├── src/
+│   ├── app/
+│   │   ├── features/          # المميزات الرئيسية
+│   │   │   ├── auth/          # تسجيل دخول وتسجيل
+│   │   │   ├── products/      # عرض المنتجات
+│   │   │   ├── cart/          # عربة التسوق
+│   │   │   └── orders/        # إدارة الطلبات
+│   │   ├── shared/            # مكونات مشتركة
+│   │   │   ├── components/    # مكونات قابلة لإعادة الاستخدام
+│   │   │   ├── services/      # خدمات عامة
+│   │   │   └── interfaces/    # تعريفات الأنواع
+│   │   └── core/              # أساسيات التطبيق
+│   │       ├── guards/        # حماية الصفحات
+│   │       ├── interceptors/  # معالجة الطلبات
+│   │       └── models/        # نماذج البيانات
+│   ├── assets/                # الصور والملفات الثابتة
+│   └── styles/                # التنسيقات العامة
+└── server/                    # الخادم الخلفي
+    ├── routes/                # مسارات API
+    ├── controllers/           # معالجة الطلبات
+    └── models/                # نماذج قاعدة البيانات
+🚀 كيفية البدء
+1. تثبيت المتطلبات
+bash
+# تثبيت Node.js (الإصدار 18 أو أعلى)
+https://nodejs.org/
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.4.
+# تثبيت Angular CLI
+npm install -g @angular/cli
+2. تشغيل المشروع
+bash
+# 1. تثبيت المكتبات
+npm install
 
-## Development server
+# 2. تشغيل الخادم الخلفي
+cd server
+npm install
+npm start
 
-To start a local development server, run:
-
-```bash
+# 3. تشغيل الواجهة الأمامية (في نافذة جديدة)
+cd ..
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+# 4. افتح المتصفح على
+http://localhost:4200
+📊 قاعدة البيانات
+الهيكل الأساسي
+javascript
+// المنتجات
+Product {
+  name: String,        // اسم المنتج
+  price: Number,       // السعر
+  category: String,    // الفئة (خضار، فواكه)
+  image: String,       // صورة المنتج
+  stock: Number,       // الكمية المتاحة
+  description: String  // الوصف
+}
 
-## Code scaffolding
+// المستخدمين
+User {
+  name: String,        // الاسم
+  email: String,       // البريد الإلكتروني
+  password: String,    // كلمة المرور
+  phone: String,       // الهاتف
+  address: String      // العنوان
+}
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+// الطلبات
+Order {
+  user: ObjectId,      // المستخدم
+  products: Array,     // المنتجات
+  total: Number,       // الإجمالي
+  status: String,      // الحالة (جديد، قيد التجهيز، منتهي)
+  date: Date          // تاريخ الطلب
+}
+🔧 إعدادات التطوير
+متغيرات البيئة (.env)
+env
+# قاعدة البيانات
+MONGODB_URI=mongodb://localhost:27017/fresh_market
 
-```bash
-ng generate component component-name
-```
+# الخادم
+PORT=3000
+NODE_ENV=development
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+# الأمان
+JWT_SECRET=your-secret-key
+أوامر npm المفيدة
+bash
+# تطوير
+npm start          # تشغيل للتطوير
+npm run build      # بناء المشروع
+npm run test       # اختبار الوحدة
 
-```bash
-ng generate --help
-```
+# الصيانة
+npm run lint       # فحص الكود
+npm run format     # تنسيق الكود
+npm run clean      # تنظيف الملفات المؤقتة
+🎨 التصميم والواجهة
+الألوان الرئيسية
+css
+الأخضر الأساسي: #10B981    /* للزراعة والطبيعة */
+الأخضر الغامق: #047857     /* للنصوص الرئيسية */
+الأبيض: #FFFFFF           /* الخلفيات */
+الرمادي الفاتح: #F9FAFB   /* الخلفيات الثانوية */
+المكونات الرئيسية
+شريط التنقل - التنقل بين الصفحات
 
-## Building
+بطاقات المنتجات - عرض المنتجات بشكل جذاب
 
-To build the project run:
+عربة التسوق - عرض المنتجات المختارة
 
-```bash
-ng build
-```
+نموذج الدفع - إتمام عملية الشراء
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+🔒 الأمان
+الميزات المتوفرة
+✅ مصادقة المستخدمين (تسجيل دخول/تسجيل)
 
-## Running unit tests
+✅ حماية المسارات
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+✅ تشفير كلمات المرور
 
-```bash
-ng test
-```
+✅ تحقق من الصلاحيات
 
-## Running end-to-end tests
+✅ حماية ضد هجمات CSRF
 
-For end-to-end (e2e) testing, run:
+📱 الاستجابة للشاشات
+التصميم المتجاوب
+css
+موبايل:  < 768px
+تابلت:   768px - 1024px
+لابتوب:  1024px - 1440px
+شاشة كبيرة: > 1440px
+🤝 المساهمة في المشروع
+كيف تساهم؟
+انسخ المشروع (Fork)
 
-```bash
-ng e2e
-```
+أنشئ فرعاً جديداً
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+bash
+git checkout -b feature/اسم-الميزة
+أضف تعديلاتك
 
-## Additional Resources
+ارسل طلب الدمج (Pull Request)
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+قواعد المساهمة
+✅ اكتب وصفاً واضحاً للتعديلات
+
+✅ اختبر التعديلات قبل الإرسال
+
+✅ اتبع أسلوب الكتابة في المشروع
+
+✅ تحدث عن مشكلتك إذا واجهت صعوبة
+
+🐛 الإبلاغ عن المشاكل
+عند الإبلاغ عن خطأ
+اشرح المشكلة بوضوح
+
+اذكر خطوات إعادة المشكلة
+
+أضف لقطة شاشة إذا أمكن
+
+اذكر المتصفح ونظام التشغيل
+
+📞 الدعم والاتصال
+طرق التواصل
+📧 البريد الإلكتروني: support@freshmarket.com
+
+🐦 تويتر: @FreshMarketApp
+
+💬 جروب الدعم: رابط الجروب
+
+📄 الرخصة
+هذا المشروع مرخص تحت رخصة MIT.
+
+🌟 شكر وتقدير
+فريق Angular على الإطار الرائع
+
+مجتمع المصادر المفتوحة
+
+جميع المساهمين في المشروع

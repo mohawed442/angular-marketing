@@ -2,20 +2,21 @@ import { Routes } from '@angular/router';
 
 export const routes: Routes = [
   {
-    path: '',
+    path: 'home',
     loadComponent: () =>
       import('./shared/components/home/home')
         .then(m => m.Home) ,
         title: 'fresh_market'
-  },
+  },  
+  { path: '', redirectTo: 'home', pathMatch: 'full' },
+  { path: 'index', redirectTo: 'home', pathMatch: 'full' },
   {
     path: 'track-order',
     loadComponent: () =>
       import('./shared/components/track-order/track-order')
         .then(m => m.TrackOrder),
         title: 'track-order'
-  },
-  {
+  },{
     path: 'contact-me',
     loadComponent: () =>
       import('./shared/components/contact-me/contact-me')
@@ -100,11 +101,31 @@ export const routes: Routes = [
         title: 'ResetPassword'
   }
   ,{
-     path: 'forgot-password',
+     path: 'forgot-password/:token',
     loadComponent: () =>
       import('./features/auth/pages/forgot-password/forgot-password')
         .then(m => m.ForgotPassword),
         title: 'ForgotPassword'
+  }
+  ,{
+     path: 'loding',
+    loadComponent: () =>
+      import('./shared/components/lodning/lodning')
+        .then(m => m.Lodning),
+        title: 'loding'
+  }
+  ,{
+     path: 'notification',
+    loadComponent: () =>
+      import('./shared/components/notification/notification')
+        .then(m => m.notification),
+        title: 'notification'
+  },{
+     path: '**',
+    loadComponent: () =>
+      import('./shared/components/not-found/not-found')
+        .then(m => m.NotFound),
+        title: 'not-found'
   }
 
 ];

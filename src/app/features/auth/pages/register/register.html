@@ -1,69 +1,116 @@
 <section class="py-16 min-h-screen flex items-center justify-center bg-gray-50 dark:bg-dark-bg">
-            <div class="container mx-auto px-4">
-                <div class="max-w-2xl mx-auto">
-                    <div class="bg-white dark:bg-dark-card rounded-2xl shadow-xl p-8 border border-gray-100 dark:border-gray-700">
-                        <div class="text-center mb-8">
-                            <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-green-600">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-plus" class="lucide lucide-user-plus w-8 h-8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><line x1="19" x2="19" y1="8" y2="14"></line><line x1="22" x2="16" y1="11" y2="11"></line></svg>
+    <div class="container mx-auto px-4">
+        <div class="max-w-2xl mx-auto">
+            <div class="bg-white dark:bg-dark-card rounded-2xl shadow-xl p-8 border border-gray-100 dark:border-gray-700">
+                <div class="text-center mb-8">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-green-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="user-plus" class="lucide lucide-user-plus w-8 h-8"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><line x1="19" x2="19" y1="8" y2="14"></line><line x1="22" x2="16" y1="11" y2="11"></line></svg>
+                    </div>
+                    <h2 class="text-3xl font-bold mb-2">إنشاء حساب جديد</h2>
+                    <p class="text-gray-500 dark:text-gray-400">انضم إلينا واستمتع بتجربة تسوق مميزة</p>
+                </div>
+
+                <form [formGroup]="signupForm" (ngSubmit)="onSubmit()" class="space-y-5">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-sm font-bold mb-2">الاسم الأول</label>
+                            <input formControlName="firstName" type="text" placeholder="أحمد" 
+                                   class="w-full bg-gray-50 dark:bg-gray-800 border rounded-xl py-3 px-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                                   [class.border-red-500]="firstName?.invalid && firstName?.touched"
+                                   [class.border-gray-200]="!firstName?.invalid || !firstName?.touched">
+                            <div *ngIf="firstName?.invalid && firstName?.touched" class="mt-1 text-red-500 text-sm">
+                                <span *ngIf="firstName?.errors?.['required']">الاسم الأول مطلوب</span>
+                                <span *ngIf="firstName?.errors?.['minlength']">يجب أن يكون الاسم 3 أحرف على الأقل</span>
                             </div>
-                            <h2 class="text-3xl font-bold mb-2">إنشاء حساب جديد</h2>
-                            <p class="text-gray-500 dark:text-gray-400">انضم إلينا واستمتع بتجربة تسوق مميزة</p>
                         </div>
-
-                        <form class="space-y-5">
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-                                <div>
-                                    <label class="block text-sm font-bold mb-2">الاسم الأول</label>
-                                    <input type="text" placeholder="أحمد" class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl py-3 px-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all">
-                                </div>
-                                <div>
-                                    <label class="block text-sm font-bold mb-2">اسم العائلة</label>
-                                    <input type="text" placeholder="محمد" class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl py-3 px-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all">
-                                </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">اسم العائلة</label>
+                            <input formControlName="lastName" type="text" placeholder="محمد"
+                                   class="w-full bg-gray-50 dark:bg-gray-800 border rounded-xl py-3 px-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                                   [class.border-red-500]="lastName?.invalid && lastName?.touched"
+                                   [class.border-gray-200]="!lastName?.invalid || !lastName?.touched">
+                            <div *ngIf="lastName?.invalid && lastName?.touched" class="mt-1 text-red-500 text-sm">
+                                <span *ngIf="lastName?.errors?.['required']">اسم العائلة مطلوب</span>
+                                <span *ngIf="lastName?.errors?.['minlength']">يجب أن يكون اسم العائلة 3 أحرف على الأقل</span>
                             </div>
-
-                            <div>
-                                <label class="block text-sm font-bold mb-2">البريد الإلكتروني</label>
-                                <div class="relative">
-                                    <input type="email" placeholder="example@email.com" class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl py-3 pr-12 pl-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" class="lucide lucide-mail absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
-                                </div>
-                            </div>
-
-                            <div>
-                                <label class="block text-sm font-bold mb-2">رقم الهاتف</label>
-                                <div class="relative">
-                                    <input type="tel" placeholder="01xxxxxxxxx" class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl py-3 pr-12 pl-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all">
-                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone" class="lucide lucide-phone absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
-                                </div>
-                            </div>
-
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-                                <div>
-                                    <label class="block text-sm font-bold mb-2">كلمة المرور</label>
-                                    <div class="relative">
-                                        <input type="password" placeholder="••••••••" class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl py-3 pr-12 pl-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lock" class="lucide lucide-lock absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                                    </div>
-                                </div>
-                                <div>
-                                    <label class="block text-sm font-bold mb-2">تأكيد كلمة المرور</label>
-                                    <div class="relative">
-                                        <input type="password" placeholder="••••••••" class="w-full bg-gray-50 dark:bg-gray-800 border border-gray-200 dark:border-gray-700 rounded-xl py-3 pr-12 pl-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lock" class="lucide lucide-lock absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <button type="button" onclick="showPage('email-verification')" class="w-full bg-green-600 hover:bg-green-700 text-white py-3.5 rounded-xl font-bold text-lg transition-all transform hover:scale-[1.02] shadow-lg shadow-green-600/30">
-                                إنشاء الحساب
-                            </button>
-                        </form>
-
-                        <div class="mt-8 text-center border-t border-gray-100 dark:border-gray-700 pt-6">
-                            <p class="text-gray-600 dark:text-gray-400">لديك حساب بالفعل؟ <a href="#" onclick="showPage('login')" class="text-green-600 hover:text-green-700 font-bold">سجل دخولك</a></p>
                         </div>
                     </div>
+
+                    <div>
+                        <label class="block text-sm font-bold mb-2">البريد الإلكتروني</label>
+                        <div class="relative">
+                            <input formControlName="email" type="email" placeholder="example@email.com"
+                                   class="w-full bg-gray-50 dark:bg-gray-800 border rounded-xl py-3 pr-12 pl-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                                   [class.border-red-500]="email?.invalid && email?.touched"
+                                   [class.border-gray-200]="!email?.invalid || !email?.touched">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="mail" class="lucide lucide-mail absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+                        </div>
+                        <div *ngIf="email?.invalid && email?.touched" class="mt-1 text-red-500 text-sm">
+                            <span *ngIf="email?.errors?.['required']">البريد الإلكتروني مطلوب</span>
+                            <span *ngIf="email?.errors?.['email']">يرجى إدخال بريد إلكتروني صحيح</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-bold mb-2">رقم الهاتف</label>
+                        <div class="relative">
+                            <input formControlName="phone" type="tel" placeholder="01xxxxxxxxx"
+                                   class="w-full bg-gray-50 dark:bg-gray-800 border rounded-xl py-3 pr-12 pl-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                                   [class.border-red-500]="phone?.invalid && phone?.touched"
+                                   [class.border-gray-200]="!phone?.invalid || !phone?.touched">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="phone" class="lucide lucide-phone absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+                        </div>
+                        <div *ngIf="phone?.invalid && phone?.touched" class="mt-1 text-red-500 text-sm">
+                            <span *ngIf="phone?.errors?.['required']">رقم الهاتف مطلوب</span>
+                            <span *ngIf="phone?.errors?.['pattern']">يرجى إدخال رقم هاتف صحيح</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label class="block text-sm font-bold mb-2">كلمة المرور</label>
+                            <div class="relative">
+                                <input formControlName="password" type="password" placeholder="••••••••"
+                                       class="w-full bg-gray-50 dark:bg-gray-800 border rounded-xl py-3 pr-12 pl-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                                       [class.border-red-500]="password?.invalid && password?.touched"
+                                       [class.border-gray-200]="!password?.invalid || !password?.touched">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lock" class="lucide lucide-lock absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                            </div>
+                            <div *ngIf="password?.invalid && password?.touched" class="mt-1 text-red-500 text-sm">
+                                <span *ngIf="password?.errors?.['required']">كلمة المرور مطلوبة</span>
+                                <span *ngIf="password?.errors?.['minlength']">يجب أن تكون كلمة المرور 6 أحرف على الأقل</span>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">تأكيد كلمة المرور</label>
+                            <div class="relative">
+                                <input formControlName="confirmPassword" type="password" placeholder="••••••••"
+                                       class="w-full bg-gray-50 dark:bg-gray-800 border rounded-xl py-3 pr-12 pl-4 focus:ring-2 focus:ring-green-500 focus:border-transparent transition-all"
+                                       [class.border-red-500]="confirmPassword?.invalid && confirmPassword?.touched"
+                                       [class.border-gray-200]="!confirmPassword?.invalid || !confirmPassword?.touched">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lock" class="lucide lucide-lock absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 w-5 h-5"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                            </div>
+                            <div *ngIf="confirmPassword?.invalid && confirmPassword?.touched" class="mt-1 text-red-500 text-sm">
+                                <span *ngIf="confirmPassword?.errors?.['required']">تأكيد كلمة المرور مطلوب</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- عرض خطأ مطابقة كلمة المرور -->
+                    <div *ngIf="signupForm.errors?.['passwordMismatch'] && password?.touched && confirmPassword?.touched" 
+                         class="text-red-500 text-sm">
+                        كلمة المرور وتأكيدها غير متطابقين
+                    </div>
+
+                    <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white py-3.5 rounded-xl font-bold text-lg transition-all transform hover:scale-[1.02] shadow-lg shadow-green-600/30">
+                        إنشاء الحساب
+                    </button>
+                </form>
+
+                <div class="mt-8 text-center border-t border-gray-100 dark:border-gray-700 pt-6">
+                    <p class="text-gray-600 dark:text-gray-400">لديك حساب بالفعل؟ <a routerLink="/login" class="text-green-600 hover:text-green-700 font-bold">سجل دخولك</a></p>
                 </div>
             </div>
-        </section>
+        </div>
+    </div>
+</section>

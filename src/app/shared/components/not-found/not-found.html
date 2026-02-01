@@ -1,0 +1,35 @@
+<div
+    class="min-h-screen flex items-center justify-center bg-gradient-to-b from-green-700 via-green-800 to-green-900 relative overflow-hidden text-white">
+
+    <!-- تأثير ضوء طبيعي -->
+    <div class="absolute top-[-120px] left-[-120px] w-[450px] h-[450px] bg-green-600/20 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-[-120px] right-[-120px] w-[450px] h-[450px] bg-green-600/20 rounded-full blur-3xl">
+    </div>
+
+    <!-- ظل الأرض -->
+    <div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-black/40 to-transparent"></div>
+
+    <!-- الكارد الزجاجي -->
+    <div
+        class="relative z-10 backdrop-blur-xl bg-white/5 border border-white/10 p-12 rounded-3xl shadow-2xl text-center max-w-lg w-full">
+
+        <h1
+            class="text-8xl font-extrabold bg-gradient-to-r from-green-500 to-green-600 bg-clip-text text-transparent drop-shadow-lg">
+            404
+        </h1>
+
+        <h2 class="mt-4 text-2xl font-semibold">
+            وصلت لمكان مش مزروع 🌿
+        </h2>
+
+        <p class="mt-3 text-green-100/80 leading-relaxed">
+            الصفحة اللي بتدور عليها مش موجودة...
+            بس ما تقلقش، محصولنا لسه بخير 😄
+        </p>
+
+        <button routerLink="/"
+            class=" cursor-pointer mt-8 px-8 py-3 rounded-xl bg-gradient-to-r from-green-600 to-green-700 hover:scale-105 transition-all duration-300 shadow-lg">
+            الرجوع للصفحة الرئيسية
+        </button>
+    </div>
+</div>
